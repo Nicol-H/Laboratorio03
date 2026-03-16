@@ -1,0 +1,25 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-Laboratorio03-7041.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\Laboratorio03Editor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03Character.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03GameMode.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03HUD.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03Projectile.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Nave.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\NavesContent.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03.init.gen.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03Character.gen.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03GameMode.gen.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03HUD.gen.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Laboratorio03Projectile.gen.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Nave.gen.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\NavesContent.gen.cpp.obj"
+"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\Default.rc2.res"
+/OUT:"D:\Proyectos VSC2022\Laboratorio03\Intermediate\Build\Win64\UE4Editor\Development\Laboratorio03\UE4Editor-Laboratorio03-7041.lib"
